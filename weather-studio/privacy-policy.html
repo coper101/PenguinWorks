@@ -31,7 +31,7 @@
           Weather Studio is designed to provide personalized weather while
           minimizing the amount of information we process.
         </p>
-        <p class="ws-meta">Last updated December 5, 2026</p>
+        <p class="ws-meta">Last updated December 13, 2026</p>
       </header>
 
       <div class="ws-content">
@@ -48,7 +48,7 @@
         <h2>Weather Data</h2>
         <p>
           Weather Studio uses Apple Weather (WeatherKit) to obtain weather
-          information such as current conditions, forecasts, and air quality.
+          information such as current conditions and forecasts.
           When you view weather for a selected location, the coordinates of that
           location may be provided to Apple's weather service so it can retrieve
           the relevant forecast for you.
@@ -94,7 +94,8 @@
           <li>
             Product interactions (for example, opening the app, adding or
             switching weather locations, customizing dashboards, and configuring
-            widgets)
+            widgets), theme selections, purchase and restore outcomes, and
+            rewarded-ad outcomes
           </li>
           <li>App version</li>
           <li>Operating system version</li>
@@ -163,9 +164,9 @@
           </li>
         </ul>
         <p>
-          These settings are stored on your device. Purchase verification may
-          communicate with Apple; ad delivery and consent may communicate with
-          Google. Weather Studio does not use
+          These settings are stored on your device. Purchase and entitlement
+          verification communicate with Apple and RevenueCat; ad delivery and
+          consent may communicate with Google. Weather Studio does not use
           iCloud or CloudKit, and there is no account-based cloud syncing.
         </p>
 
@@ -178,8 +179,21 @@
           your weather even when the app is not running.
         </p>
         <p>
-          Widgets render from this locally cached information and do not perform
-          their own network requests or collect location data themselves.
+          Widgets use locally cached information and may request updated weather
+          directly from Apple Weather / WeatherKit for their configured location.
+          These requests use the stored location coordinates. Widgets do not
+          independently request access to your device's location sensors.
+        </p>
+
+        <h2>Apple Watch</h2>
+        <p>
+          If you use the companion Apple Watch app, Weather Studio transfers
+          the selected weather location (including its name and coordinates),
+          weather snapshots, and display preferences from your iPhone to your
+          paired Apple Watch through Apple's WatchConnectivity framework. The
+          Watch app and complications store this information locally and may
+          request updated weather directly from WeatherKit using the synced
+          coordinates. This is separate from account-based cloud syncing.
         </p>
 
         <h2>Third-Party Services</h2>
@@ -234,6 +248,16 @@
           own policies; we do not receive your payment-card details. See
           <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.
         </p>
+        <p>
+          <strong>RevenueCat</strong> manages purchase verification, restoration,
+          and access to purchased seasonal themes. Its SDK creates an anonymous
+          app user identifier and processes purchase and transaction information,
+          product identifiers, and entitlement status to provide these features.
+          Weather Studio does not supply RevenueCat with your saved weather
+          locations, precise coordinates, name, email address, or payment-card
+          details. Apple handles billing. See
+          <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Policy</a>.
+        </p>
 
         <h2>Data Sale</h2>
         <p>Weather Studio does not sell personal information.</p>
@@ -264,7 +288,9 @@
           Google controls retention of advertising and consent data under its
           privacy policies. Third-party services may process information outside
           your country. Locally stored reward unlocks remain until app data is
-          removed; Apple manages purchase records separately.
+          removed; Apple and RevenueCat retain purchase-related information
+          under their respective policies to support purchase verification and
+          restoration.
         </p>
 
         <h2>Your Choices</h2>
