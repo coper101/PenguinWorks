@@ -54,6 +54,13 @@
           the relevant forecast for you.
         </p>
         <p>
+          Weather Studio also uses Open-Meteo's Air Quality API for air-quality
+          information. Requests send the selected location's latitude and
+          longitude to Open-Meteo, including device coordinates when you select
+          your current location. Open-Meteo also receives your IP address as part
+          of the network request.
+        </p>
+        <p>
           Weather Studio does not operate its own weather service or server.
           Weather data received from Apple may be cached on your device so it
           can be displayed when offline and made available to your widgets.
@@ -75,8 +82,9 @@
         <p>
           Saved locations — including the current-location entry if you add it —
           are stored on your device together with their coordinates (latitude
-          and longitude). Weather Studio sends selected weather coordinates only
-          to Apple as needed for forecasts and location names. We do not pass
+          and longitude). Weather Studio sends selected weather coordinates to
+          Apple as needed for forecasts and location names, and to Open-Meteo
+          for air-quality information. We do not pass
           saved weather locations or precise device coordinates to TelemetryDeck
           or Google AdMob. Ad services may independently infer an approximate
           location from your IP address, as explained below.
@@ -142,10 +150,12 @@
 
         <h2>Data Used for Tracking</h2>
         <p>
-          Weather Studio does not use collected information to track you across
-          apps or websites owned by other companies. Rewarded ads are configured
-          without personalized cross-app advertising, and the app does not request
-          permission to access the advertising identifier for tracking.
+          Weather Studio does not use TelemetryDeck analytics for cross-app
+          tracking. Rewarded ad requests are configured as non-personalized,
+          and the app does not request permission to access the advertising
+          identifier for tracking. These settings do not mean that Google
+          processes no data; its advertising and consent processing is described
+          above and in Google's linked policies.
         </p>
 
         <h2>Local Data and Preferences</h2>
@@ -205,6 +215,11 @@
             of the selected location
           </li>
           <li>
+            <strong>Open-Meteo Air Quality API</strong> — Providing air-quality
+            information · Selected location coordinates and the IP address used
+            for the request
+          </li>
+          <li>
             <strong>Apple Maps (MapKit) geocoding</strong> — Searching for
             locations and resolving the current location's city and country name
             · Search text and location coordinates
@@ -226,6 +241,10 @@
           <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/"
             >https://www.apple.com/legal/privacy/data/en/apple-maps/</a
           >
+        </p>
+        <p>
+          Open-Meteo Terms &amp; Privacy:
+          <a href="https://open-meteo.com/en/terms">Open-Meteo's Terms &amp; Privacy</a>
         </p>
         <p>
           TelemetryDeck Privacy Policy:
@@ -275,6 +294,13 @@
           configurations, and cached weather data — remains on your device until
           you remove or reset it, or until the app is deleted. Weather Studio
           does not sync this data to a cloud service.
+        </p>
+        <p>
+          Open-Meteo's API privacy policy states that it may collect IP addresses
+          for technical operations and misuse prevention. Its troubleshooting
+          server logs may include geographical coordinates and are deleted after
+          90 days. See
+          <a href="https://open-meteo.com/en/terms">Open-Meteo's Terms &amp; Privacy</a>.
         </p>
         <p>
           Analytics data is retained in accordance with TelemetryDeck's privacy
