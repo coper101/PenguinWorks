@@ -54,16 +54,21 @@
           the relevant forecast for you.
         </p>
         <p>
-          Weather Studio also uses Open-Meteo's Air Quality API for air-quality
-          information. Requests send the selected location's latitude and
-          longitude to Open-Meteo, including device coordinates when you select
-          your current location. Open-Meteo also receives your IP address as part
-          of the network request.
+          Weather Studio also uses OpenWeather's Air Pollution API for
+          air-quality information. Requests send the selected location's
+          latitude and longitude to OpenWeather, including device coordinates
+          when you select your current location. OpenWeather also receives your
+          IP address as part of the network request. Weather Studio derives the
+          displayed US AQI on your device from OpenWeather pollutant
+          observations using US EPA averaging and breakpoints; it is an estimate
+          and not an official EPA monitor reading. OpenWeather data is used
+          under the Open Database Licence (ODbL) with the attribution shown in
+          the app.
         </p>
         <p>
           Weather Studio does not operate its own weather service or server.
-          Weather data received from Apple may be cached on your device so it
-          can be displayed when offline and made available to your widgets.
+          Weather and air-quality data may be cached on your device so it can be
+          displayed when offline and made available to your widgets.
         </p>
 
         <h2>Location Information</h2>
@@ -83,7 +88,7 @@
           Saved locations — including the current-location entry if you add it —
           are stored on your device together with their coordinates (latitude
           and longitude). Weather Studio sends selected weather coordinates to
-          Apple as needed for forecasts and location names, and to Open-Meteo
+          Apple as needed for forecasts and location names, and to OpenWeather
           for air-quality information. We do not pass
           saved weather locations or precise device coordinates to TelemetryDeck
           or Google AdMob. Ad services may independently infer an approximate
@@ -215,9 +220,10 @@
             of the selected location
           </li>
           <li>
-            <strong>Open-Meteo Air Quality API</strong> — Providing air-quality
-            information · Selected location coordinates and the IP address used
-            for the request
+            <strong>OpenWeather Air Pollution API</strong> — Providing
+            air-quality observations used to estimate the displayed US AQI ·
+            Selected location coordinates and the IP address used for the
+            request
           </li>
           <li>
             <strong>Apple Maps (MapKit) geocoding</strong> — Searching for
@@ -243,8 +249,11 @@
           >
         </p>
         <p>
-          Open-Meteo Terms &amp; Privacy:
-          <a href="https://open-meteo.com/en/terms">Open-Meteo's Terms &amp; Privacy</a>
+          OpenWeather Terms &amp; Privacy:
+          <a href="https://openweathermap.org/terms">OpenWeather Terms</a> ·
+          <a href="https://openweathermap.org/privacy-policy"
+            >OpenWeather Privacy Policy</a
+          >
         </p>
         <p>
           TelemetryDeck Privacy Policy:
@@ -296,11 +305,12 @@
           does not sync this data to a cloud service.
         </p>
         <p>
-          Open-Meteo's API privacy policy states that it may collect IP addresses
-          for technical operations and misuse prevention. Its troubleshooting
-          server logs may include geographical coordinates and are deleted after
-          90 days. See
-          <a href="https://open-meteo.com/en/terms">Open-Meteo's Terms &amp; Privacy</a>.
+          OpenWeather processes air-quality requests, including the selected
+          location coordinates and the IP address used for the request, under
+          its own privacy policy and terms. See
+          <a href="https://openweathermap.org/privacy-policy"
+            >OpenWeather's Privacy Policy</a
+          >.
         </p>
         <p>
           Analytics data is retained in accordance with TelemetryDeck's privacy
