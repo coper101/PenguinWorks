@@ -79,18 +79,20 @@
 
         <h2>Analytics</h2>
         <p>
-          Wallpaper Studio uses TelemetryDeck for privacy-friendly product
-          analytics. Events describe actions such as opening the app, viewing or
-          applying a template, using an editor control, saving a project and
-          exporting. Parameters are limited to categorical values such as
-          collection, template identifier, style, layout, export method,
-          allowance state and coarse duration buckets.
+          Wallpaper Studio uses Firebase Analytics (Google Analytics for
+          Firebase) to understand aggregated usage. Events describe actions such
+          as opening the app, viewing or applying a template, using an editor
+          control, saving a project and exporting. Parameters are limited to
+          categorical values such as collection, template identifier, style,
+          layout, export method, allowance state and coarse duration buckets.
         </p>
         <p>
           Analytics never includes your wallpaper image, custom text, photo
-          contents, raw slider values or per-frame activity. TelemetryDeck also
-          receives standard technical context such as app version and device
-          model needed to operate the service.
+          contents, raw slider values or per-frame activity. Firebase may receive
+          standard technical context such as app version and device model needed
+          to operate the service. Ad personalization and advertising-identifier
+          collection are disabled, and no App Tracking Transparency prompt is
+          shown for analytics.
         </p>
 
         <h2>What we do not collect</h2>
