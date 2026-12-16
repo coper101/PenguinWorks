@@ -68,48 +68,34 @@
         }
 
         .site-header {
-            padding: 40px 0 0;
+            padding: 32px 0 0;
         }
 
         .brand {
             display: inline-flex;
             align-items: center;
-            gap: 12px;
             color: inherit;
             text-decoration: none;
         }
 
-        .brand-mark {
-            display: grid;
-            place-items: center;
-            width: 40px;
-            height: 40px;
-            border-radius: 12px;
-            background: var(--text);
-            color: var(--bg);
-            font-size: 15px;
-            font-weight: 800;
-            letter-spacing: 0.04em;
-        }
-
         .brand-name {
-            font-size: 17px;
+            font-size: 18px;
             font-weight: 700;
             letter-spacing: 0.01em;
         }
 
-        main {
+        main.shell {
             flex: 1;
-            padding: 72px 0 64px;
+            padding: 56px 24px 72px;
         }
 
         .hero {
-            max-width: 620px;
-            margin-bottom: 48px;
+            max-width: 660px;
+            margin-bottom: 40px;
         }
 
         .eyebrow {
-            margin: 0 0 14px;
+            margin: 0 0 12px;
             color: var(--accent);
             font-size: 13px;
             font-weight: 700;
@@ -117,24 +103,20 @@
             text-transform: uppercase;
         }
 
-        h1 {
-            margin: 0 0 16px;
-            font-size: clamp(34px, 6vw, 52px);
-            font-weight: 800;
-            letter-spacing: -0.03em;
-            line-height: 1.08;
-        }
-
-        .hero p {
+        .hero-lead {
             margin: 0;
-            color: var(--muted);
-            font-size: clamp(16px, 2.2vw, 19px);
+            color: var(--text);
+            font-size: clamp(22px, 3.4vw, 32px);
+            font-weight: 650;
+            letter-spacing: -0.02em;
+            line-height: 1.28;
+            text-wrap: balance;
         }
 
         .app-grid {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 16px;
+            gap: 20px;
             margin: 0;
             padding: 0;
             list-style: none;
@@ -143,9 +125,9 @@
         .app-card {
             display: flex;
             align-items: flex-start;
-            gap: 16px;
+            gap: 18px;
             height: 100%;
-            padding: 22px;
+            padding: 24px;
             border: 1px solid var(--surface-border);
             border-radius: 18px;
             background: var(--surface);
@@ -191,18 +173,19 @@
             display: block;
             color: var(--muted);
             font-size: 14.5px;
+            line-height: 1.55;
         }
 
         .app-more {
             display: inline-block;
-            margin-top: 10px;
+            margin-top: 12px;
             color: var(--accent);
             font-size: 13.5px;
             font-weight: 600;
         }
 
         .site-footer {
-            padding: 0 0 40px;
+            padding: 0 0 36px;
             color: var(--muted);
             font-size: 13.5px;
         }
@@ -213,23 +196,24 @@
 
         @media (max-width: 640px) {
             .site-header {
-                padding-top: 28px;
+                padding-top: 24px;
             }
 
-            main {
-                padding: 52px 0 48px;
+            main.shell {
+                padding: 40px 24px 52px;
             }
 
             .hero {
-                margin-bottom: 34px;
+                margin-bottom: 32px;
             }
 
             .app-grid {
                 grid-template-columns: 1fr;
+                gap: 16px;
             }
 
             .app-card {
-                padding: 18px;
+                padding: 20px;
             }
         }
     </style>
@@ -238,17 +222,15 @@
     <header class="site-header">
         <div class="shell">
             <a class="brand" href="/">
-                <span class="brand-mark" aria-hidden="true">PW</span>
                 <span class="brand-name">PenguinWorks</span>
             </a>
         </div>
     </header>
 
     <main class="shell">
-        <section class="hero" aria-labelledby="hub-title">
+        <section class="hero" aria-label="Apps">
             <p class="eyebrow">Apps</p>
-            <h1 id="hub-title">Small tools, thoughtfully made.</h1>
-            <p>PenguinWorks builds focused apps for iPhone, iPad, and Mac. Pick a product to learn more.</p>
+            <p class="hero-lead">Personal apps I use every day—made with care and shared for anyone who finds them useful.</p>
         </section>
 
         <ul class="app-grid">

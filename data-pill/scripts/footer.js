@@ -1,4 +1,9 @@
 document.addEventListener("DOMContentLoaded", function () {
+    const footerContainer = document.getElementById("footer-container");
+    if (!footerContainer || footerContainer.children.length > 0) {
+        return;
+    }
+
     fetch("footer.html") // Load footer dynamically
         .then(response => {
             if (!response.ok) {

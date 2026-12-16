@@ -125,14 +125,31 @@ body.ws a:focus-visible {
 }
 
 .ws-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
     font-size: 16px;
     font-weight: 650;
     letter-spacing: -0.01em;
     color: var(--ws-text);
 }
 
-.ws-brand:hover {
-    color: var(--ws-blue);
+.ws-brand-icon {
+    display: block;
+    flex: 0 0 auto;
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    object-fit: cover;
+}
+
+body.ws .ws-brand {
+    color: var(--ws-text);
+}
+
+body.ws .ws-brand:hover {
+    color: var(--ws-text);
     text-decoration: none;
 }
 
@@ -140,12 +157,14 @@ body.ws a:focus-visible {
     display: flex;
     align-items: center;
     gap: 22px;
+    margin-left: auto;
 }
 
 .ws-header-nav a {
     font-size: 14px;
     font-weight: 500;
     color: var(--ws-text-secondary);
+    white-space: nowrap;
 }
 
 .ws-header-nav a:hover {
@@ -313,10 +332,24 @@ body.ws a:focus-visible {
 @media (max-width: 480px) {
     .ws-header-inner {
         padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+    }
+
+    .ws-brand {
+        gap: 8px;
+        font-size: 15px;
+    }
+
+    .ws-brand-icon {
+        width: 24px;
+        height: 24px;
+        border-radius: 6px;
     }
 
     .ws-header-nav {
-        gap: 16px;
+        flex-wrap: wrap;
+        gap: 4px 12px;
     }
 
     .ws-header-nav a {

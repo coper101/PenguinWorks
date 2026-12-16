@@ -123,6 +123,17 @@ body {
     overflow-x: hidden;
 }
 
+#footer-container {
+    margin-top: auto;
+    flex-shrink: 0;
+}
+
+body.dp-home {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
 .card {
     background: var(--dp-surface);
     width: calc(100% - 50px);
