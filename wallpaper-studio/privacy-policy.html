@@ -31,7 +31,7 @@
           Wallpaper Studio is designed to create wallpapers on your device while
           minimizing the information it collects.
         </p>
-        <p class="ws-meta">Last updated December 13, 2026</p>
+        <p class="ws-meta">Last updated December 16, 2026</p>
       </header>
 
       <div class="ws-content">
@@ -69,32 +69,48 @@
           automatically.
         </p>
         <p>
-          Ad requests use Google Limited Ads mode with non-personalized,
-          restricted-data processing. Personalization, ad storage, the publisher
-          first-party ID and coarse-location collection are disabled, and
-          Google’s User Messaging Platform is used for consent where required.
-          Google may process device and ad-interaction information to deliver and
-          measure the ad. Wallpaper Studio does not use cross-app tracking and
-          does not request App Tracking Transparency permission.
+          Ad requests use Google Limited Ads mode with non-personalized ads,
+          restricted data processing, personalization disabled, the publisher
+          first-party ID disabled and the Mobile Ads SDK’s coarse-location
+          collection setting disabled. Google SDK crash reporting is also
+          disabled. Google’s User
+          Messaging Platform is used for consent where required, and the app does
+          not request App Tracking Transparency permission or use the advertising
+          identifier (IDFA) for cross-app tracking.
+        </p>
+        <p>
+          Google may process device, app-instance and ad-interaction information
+          to deliver and measure ads, prevent fraud and abuse, and produce
+          aggregated reporting under Google’s policies. Approximate/coarse
+          location derived from your IP address may be used to determine the
+          applicable privacy message and protect against fraud and abuse; the
+          Mobile Ads SDK’s coarse-location collection setting is disabled and the
+          app does not request access to precise location. Wallpaper Studio does
+          not combine this information with third-party data to track you across
+          other companies’ apps or websites and does not share it with data
+          brokers.
         </p>
 
         <h2>Analytics</h2>
         <p>
           Wallpaper Studio uses Firebase Analytics (Google Analytics for
-          Firebase) without advertising-identifier support to understand
-          aggregated usage. Events describe actions such
-          as opening the app, viewing or applying a template, using an editor
-          control, saving a project and exporting. Parameters are limited to
-          categorical values such as collection, template identifier, style,
-          layout, export method, allowance state and coarse duration buckets.
+          Firebase) without advertising-identifier (IDFA) support to understand
+          aggregated usage. Identifier for Vendor (IDFV) collection is disabled
+          in the app. Firebase Analytics still receives
+          app-instance and installation identifiers (such as the Firebase
+          Installation ID), a session identifier, and standard technical context
+          needed to operate the service so we can measure retention, unique-user
+          metrics, feature usage and the export funnel.
         </p>
         <p>
-          Analytics never includes your wallpaper image, custom text, photo
-          contents, raw slider values or per-frame activity. Firebase may receive
-          standard technical context such as app version and device model needed
-          to operate the service. Ad personalization and advertising-identifier
-          collection are disabled, and no App Tracking Transparency prompt is
-          shown for analytics.
+          Events describe actions such as opening the app, viewing or applying a
+          template, using an editor control, saving a project and exporting.
+          Parameters are limited to categorical values such as collection,
+          template identifier, style, layout, export method, allowance state and
+          coarse duration buckets. Analytics never includes your wallpaper image,
+          custom text, photo contents, raw slider values or per-frame activity.
+          Ad storage, ad personalization and IDFA collection are disabled, and no
+          App Tracking Transparency prompt is shown for analytics.
         </p>
 
         <h2>What we do not collect</h2>
