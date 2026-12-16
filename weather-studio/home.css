@@ -14,3 +14,9 @@
     line-height: 1.55;
     color: var(--ws-text-secondary);
 }
+
+.ws-app-icon {
+    display: block;
+    border-radius: 20px;
+    margin: 0 0 18px;
+}
