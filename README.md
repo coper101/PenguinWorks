@@ -38,6 +38,19 @@ app's site and is not a Data Pill landing page.
   - `echo/privacy-policy.html` - privacy policy
   - `echo/terms-of-service.html` - terms of service
 
+### Icon Studio
+
+- **Directory:** `icon-studio/`
+- **URL:** `https://penguinworksco.work/icon-studio/`
+- **Main pages:**
+  - `icon-studio/index.html` - home page
+  - `icon-studio/support.html` - support page
+  - `icon-studio/privacy-policy.html` - privacy policy
+  - `icon-studio/terms-of-use.html` - terms of use
+- **Shared assets:** `icon-studio/assets/`, `icon-studio/icon-studio.css`,
+  `icon-studio/home.css`, `icon-studio/privacy-policy.css`,
+  `icon-studio/support.css`
+
 ### ViewGraph
 
 - **Directory:** `view-graph/`
@@ -50,7 +63,7 @@ app's site and is not a Data Pill landing page.
 - **URL:** `https://penguinworksco.work/weather-studio/`
 
 The root `sitemap.xml` lists the brand hub, Data Pill pages, and the Echo,
-ViewGraph, and Weather Studio sites. `CNAME` and `app-ads.txt` stay at the
+Icon Studio, ViewGraph, Wallpaper Studio, and Weather Studio sites. `CNAME` and `app-ads.txt` stay at the
 repository root; `app-ads.txt` must remain available at the domain root.
 
 ## Data Pill Articles
