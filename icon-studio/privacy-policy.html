@@ -34,7 +34,7 @@
           Icon Studio is designed to browse, customize and export icon packs on
           your device while minimizing the information it collects.
         </p>
-        <p class="ws-meta">Last updated December 19, 2026</p>
+        <p class="ws-meta">Last updated December 21, 2026</p>
       </header>
 
       <div class="ws-content">
@@ -108,15 +108,15 @@
         </p>
         <p>
           A reward is granted only after the ad reports that the reward was
-          earned. Closing or cancelling an ad early grants nothing. Development
-          and TestFlight builds use Google’s test ad identifiers; app-specific
-          production ad settings are not active in the current release
-          candidate.
+          earned. Closing or cancelling an ad early grants nothing. App Store
+          releases use app-specific AdMob identifiers. Ad availability depends
+          on network connectivity, applicable consent requirements, Google’s
+          app approval and available ad inventory.
         </p>
 
         <h2>Analytics</h2>
         <p>
-          When configured, Icon Studio uses Firebase Analytics (Google Analytics
+          Icon Studio uses Firebase Analytics (Google Analytics
           for Firebase) without advertising-identifier (IDFA) support to
           understand aggregated usage. Identifier for Vendor (IDFV) collection is
           disabled in the app. Firebase Analytics still receives app-instance
@@ -132,14 +132,17 @@
           requesting, completing or failing an export or rewarded ad. Parameters
           are limited to bounded categorical values such as pack identifier,
           style, item count, export type, allowance state, reward outcome and
-          coarse latency buckets. Analytics never includes your icons, images,
-          saved pack names, filenames, free-form text or personal data. Ad
+          coarse latency buckets. Custom event parameters do not include your
+          icons, images, saved pack names, filenames or free-form text. Firebase
+          receives the technical identifiers described above. Ad
           storage, ad user data and ad personalization consent are denied, and
           no App Tracking Transparency prompt is shown for analytics.
         </p>
         <p>
-          In the current release candidate Firebase is not configured, so
-          analytics stays local on the device and nothing is sent to Firebase.
+          Firebase Analytics is configured in Icon Studio 1.0.0. Usage events
+          and their technical context are sent to Google for analytics;
+          favorites, editable projects and exported artwork remain on your
+          device unless you choose to share them.
         </p>
 
         <h2>Installed apps and icon installation</h2>
@@ -174,8 +177,10 @@
           Options entry appears in Settings so you can review or change your ad
           consent choices. Icon Studio requests non-personalized Limited Ads
           settings regardless of your choices and does not offer cross-app
-          tracking. The current release candidate does not provide a separate
-          in-app analytics opt-out; analytics is not configured in this build.
+          tracking. Icon Studio 1.0.0 does not provide a separate in-app analytics
+          opt-out. Advertising consent choices do not disable product analytics;
+          analytics storage is enabled while advertising storage, ad user data
+          and ad personalization consent are denied for Firebase Analytics.
           You can clear local data by deleting saved packs and favorites in the
           app or by removing the app.
         </p>
