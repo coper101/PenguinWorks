@@ -8,6 +8,11 @@
     <title>Support — Icon Studio</title>
     <meta name="description" content="Help with Icon Studio icon installation, exports, rewarded ads and Photos access." />
     <link rel="canonical" href="https://penguinworksco.work/icon-studio/support.html" />
+    <link rel="icon" href="/icon-studio/assets/favicon.ico?v=1" sizes="any" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icon-studio/assets/favicon-16x16.png?v=1" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icon-studio/assets/favicon-32x32.png?v=1" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/icon-studio/assets/favicon-48x48.png?v=1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon-studio/assets/apple-touch-icon.png?v=1" />
     <link rel="stylesheet" href="icon-studio.css?v=1" />
     <link rel="stylesheet" href="support.css" />
   </head>
@@ -33,7 +38,10 @@
         <h1 class="ws-title">Support</h1>
         <p class="ws-intro">
           If something isn’t working, restart Icon Studio and make sure you’re
-          running the latest version. Most questions are answered below.
+          running the latest version. Most questions are answered below. In the
+          app, open Settings &gt; Icon Installation Guide for the current manual
+          steps. Feature and catalog details may change in updates; check the
+          App Store listing for current version and feature information.
         </p>
       </header>
 
@@ -46,12 +54,10 @@
         <div class="ws-qa">
           <h3>How do I add an exported icon to my Home Screen?</h3>
           <p>
-            Export the pack, open the ZIP in Files and extract the icon you want
-            (or save a single icon to Photos). Then open Shortcuts, create a
-            shortcut with the Open App action for the app, tap its details,
-            choose Add to Home Screen, pick the exported icon image, and name
-            it. Repeat for each app. Icon Studio cannot replace app icons
-            automatically and does not access your installed apps.
+            Export the icons you want, then follow the
+            <a href="#installing-icons">Installing icons</a> guide below. Icon
+            Studio cannot replace app icons automatically and does not access
+            your installed apps.
           </p>
         </div>
         <div class="ws-qa">
@@ -61,8 +67,9 @@
             day. A full-pack export counts as one transaction, not one per icon,
             and a single-icon export uses the same rule. After that, you can
             watch an optional short rewarded video to earn one extra export
-            credit. Credits stay saved until a successful export, and the free
-            export resets at local midnight.
+            credit. Earned credits carry over to future days and stay saved
+            until a successful export, and the free export resets at local
+            midnight.
           </p>
         </div>
         <div class="ws-qa">
@@ -93,9 +100,11 @@
         <div class="ws-qa">
           <h3>Are my icons uploaded?</h3>
           <p>
-            No. Icons are composed or generated on your device, and saved packs
-            and exports stay on your device. Photos access is add-only and used
-            only when you choose Save to Photos for a single icon.
+            No. Icon exports and saved packs are created on your device from
+            artwork bundled with the app. Photos access is add-only and used
+            only when you choose Save to Photos for a single icon. The share
+            sheet exports through temporary files without requiring Photos
+            access.
           </p>
         </div>
         <div class="ws-qa">
@@ -109,13 +118,39 @@
           </p>
         </div>
 
-        <h2>Installing icons</h2>
+        <h2 id="installing-icons">Installing icons</h2>
         <p>
-          After exporting, open the ZIP in Files and extract the needed
-          <code>app-id.png</code> icons, or save a single icon to Photos. In
-          Shortcuts, create a shortcut with the Open App action, open its
-          details, choose Add to Home Screen, pick the exported image and name
-          it. Repeat for each app.
+          Icon Studio exports PNG artwork and provides manual installation
+          guidance; iOS does not add custom Home Screen icons automatically.
+          Full-pack exports produce a ZIP containing one PNG per supported app
+          plus <code>manifest.json</code>, and a matching
+          <code>Wallpaper.png</code> when that option is enabled. Single-icon
+          exports produce a PNG that can be shared or saved to Photos.
+        </p>
+        <ul>
+          <li>
+            Open the exported ZIP in Files and extract the
+            <code>app-id.png</code> icons you need, or save a single icon to
+            Photos.
+          </li>
+          <li>
+            In Shortcuts, tap + to create a new shortcut, add the “Open App”
+            action, and choose the app you want to launch.
+          </li>
+          <li>
+            Name the shortcut after the app, tap its details, choose “Add to
+            Home Screen”, then choose the exported icon from Photos or Files as
+            the Home Screen image and name it.
+          </li>
+          <li>
+            Repeat for each app and arrange the shortcuts on your Home Screen or
+            in folders.
+          </li>
+        </ul>
+        <p>
+          Shortcuts open the original apps; notifications, App Library and some
+          system surfaces continue to show the original icon. Icon Studio does
+          not access your installed apps or replace icons automatically.
         </p>
 
         <h2>Privacy</h2>
@@ -128,8 +163,8 @@
         <p>
           Still need help? Email
           <a href="mailto:penguinworksco@gmail.com">penguinworksco@gmail.com</a>
-          and include your iPhone model, iOS version and a short description of
-          the issue. We usually reply within two business days.
+          and include your device model, OS version and a short description of
+          the issue.
         </p>
       </div>
     </main>
